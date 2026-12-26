@@ -16,7 +16,7 @@ class UjiCariLink(unittest.TestCase):
         self.assertEqual(bot.cari_link("claude.ai/referral/AbC123_xy-9?s=1"), [LINK])
 
     def test_format_pesan_klaim(self):
-        link = "https://claude.ai/referral/WJdK5qYUDA"
+        link = "https://claude.ai/referral/Contoh5678"
         self.assertEqual(bot.cari_link(f"🎁 KLAIM : {link}"), [link])
 
     def test_duplikat_jadi_satu(self):
