@@ -1,0 +1,9 @@
+# Rahasia: jangan pernah di-commit
+.env
+*.session
+*.session-journal
+
+# Data lokal
+seen.txt
+__pycache__/
+venv/
